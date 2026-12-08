@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservations & Orders | Bethel Refreshers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">BETHEL REFRESHERS</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="reservation.html">Reservations & Orders</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<main class="reservation-container">
+
+    <section class="reservation-heading">
+        <h1>Reservations & Online Orders</h1>
+        <p>Welcome to Bethel Refreshers. Reserve your table or order your favourite meal.</p>
+    </section>
+
+    <!-- RESERVATION SECTION -->
+
+    <section class="booking-section">
+
+        <h2>Make a Reservation</h2>
+
+        <form id="reservationForm">
+
+            <label for="guestName">Full Name</label>
+            <input type="text" id="guestName" required>
+
+            <label for="guestPhone">Phone Number</label>
+            <input type="tel" id="guestPhone" required>
+
+            <label for="reservationDate">Reservation Date</label>
+            <input type="date" id="reservationDate" required>
+
+            <label for="reservationTime">Reservation Time</label>
+            <input type="time" id="reservationTime" required>
+
+            <label for="guestCount">Number of Guests</label>
+            <input type="number" id="guestCount" min="1" required>
+
+            <label for="reservationMessage">Additional Information</label>
+            <textarea id="reservationMessage"
+                placeholder="Any special requests?"></textarea>
+
+            <button type="submit">SEND RESERVATION</button>
+
+        </form>
+
+    </section>
+
+
+    <!-- ORDER SECTION -->
+
+    <section class="booking-section">
+
+        <h2>Place Your Food Order</h2>
+
+        <p>First, view our food menu and choose what you would like.</p>
+
+        <a href="menu.html" class="menu-button">
+            VIEW FOOD MENU
+        </a>
+
+        <form id="orderForm">
+
+            <label for="orderName">Full Name</label>
+            <input type="text" id="orderName" required>
+
+            <label for="orderPhone">Phone Number</label>
+            <input type="tel" id="orderPhone" required>
+
+            <label for="foodItems">Write the Food You Want</label>
+            <textarea id="foodItems"
+                rows="5"
+                placeholder="Example: 2 plates of rice and beef, 1 chicken..."
+                required></textarea>
+
+            <label for="foodQuantity">Total Quantity</label>
+            <input type="number" id="foodQuantity" min="1" required>
+
+            <label for="orderType">Order Type</label>
+            <select id="orderType" required>
+                <option value="">Select order type</option>
+                <option value="Take Away">Take Away</option>
+                <option value="Delivery">Delivery</option>
+            </select>
+
+            <div id="deliveryAddressGroup" hidden>
+                <label for="deliveryAddress">Delivery Address</label>
+                <textarea id="deliveryAddress"
+                    placeholder="Enter your delivery location"></textarea>
+            </div>
+
+            <label for="paymentMethod">Payment Method</label>
+            <select id="paymentMethod" required>
+                <option value="">Choose Payment Method</option>
+                <option value="M-Pesa Pay bill">M-Pesa Pay bill</option>
+                <option value="Cash on Delivery">Cash on Delivery</option>
+                <option value="Pay at Restaurant">Pay at Restaurant</option>
+            </select>
+
+            <!-- MPESA DETAILS -->
+
+            <div id="mpesaDetails" class="mpesa-details" hidden>
+
+                <h3>M-Pesa Pay bill Payment</h3>
+
+                <p><strong>Business Number:</strong> 400200</p>
+                <p><strong>Account Number:</strong> 20875969</p>
+                <p><strong>Account Name:</strong> BETHEL REFRESHERS</p>
+
+                <p>Complete your payment using M-Pesa and keep your transaction message.</p>
+
+            </div>
+
+            <label for="orderNotes">Additional Instructions</label>
+            <textarea id="orderNotes"
+                placeholder="Any other instructions?"></textarea>
+
+            <button type="submit">SUBMIT FOOD ORDER</button>
+
+        </form>
+
+    </section>
+
+</main>
+<div class="back-home-container">
+    <a href="index.html" class="back-home-button">
+        <span>←</span> BACK TO HOME
+    </a>
+</div>
+<footer>
+    <p>&copy; 2026 Bethel Refreshers. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

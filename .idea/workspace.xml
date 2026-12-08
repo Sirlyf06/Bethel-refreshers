@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="b43b7a52-1ca4-4fe0-9e3a-fb69732b3c8d" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/Bethel Refreshers.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/about.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/contact.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gallery.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/bread with sausages.jfif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/card.jfif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/confrence area.jfif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/dining area 1.jfif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/dining area 3.jfif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/dining area2.jfif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/entrance.jfif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/fried matoke.jfif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/fries.jfif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/hot beavarages menu page.jfif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/juice.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/lunch delicacy.jfif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/main dishes  menu page.jfif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/menu breakfast page.jfif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/menu pizza and pasta page.jfif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/pancakes.jfif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/pasta.jfif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/rice&amp;fish.jfif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/snacks menu page.jfif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/washrooms.jfif" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/menu.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/reservation.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/script.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/style.css" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="HTML File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="3MzvXpqIRa2gOuEZXw11mgYGe12" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/ASC/PycharmProjects/Bethel Refreshers/videos&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\ASC\PycharmProjects\Bethel Refreshers\videos" />
+      <recent name="C:\Users\ASC\PycharmProjects\Bethel Refreshers\images" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-164cda30dcd9-0af03a5fa574-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.26830.99" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="b43b7a52-1ca4-4fe0-9e3a-fb69732b3c8d" name="Changes" comment="" />
+      <created>1796366252765</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796366252765</updated>
+    </task>
+    <servers />
+  </component>
+</project>
